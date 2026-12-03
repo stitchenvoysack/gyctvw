@@ -1,0 +1,15 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.env
+upload.sh
+.idea
+data
+docker-compose.yml
+app/data/
+/app/
+exclude.txt
+trades.db
+trades.db-shm
+trades.db-wal
+dualmom_state.json
+dualmom_state.json.tmp
+tasks.md
